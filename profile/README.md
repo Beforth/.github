@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="BeForth: custom ERP and business software built around your process" width="100%" />
+<img src="assets/beforth-hero.svg" alt="BeForth: custom ERP and business software built around your process" width="100%" />
 
 <a href="https://beforth.in"><img src="https://img.shields.io/badge/beforth.in-1C75BC?style=flat-square&logo=vercel&logoColor=white" /></a>
 <a href="https://linkedin.com/company/beforth-in"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
@@ -14,7 +14,7 @@
 ## What we build
 
 <div align="center">
-<img src="assets/services.svg" alt="BeForth service lines: custom ERP, CRM, HRMS and payroll, inventory, automation, web apps, mobile apps" width="100%" />
+<img src="assets/beforth-services.svg" alt="BeForth service lines: custom ERP, CRM, HRMS and payroll, inventory, automation, web apps, mobile apps" width="100%" />
 </div>
 
 ## Platforms
