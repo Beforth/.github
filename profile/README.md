@@ -1,99 +1,52 @@
- <div align="center">
+<div align="center">
 
-# BeForth
+<img src="assets/hero.svg" alt="BeForth: custom ERP and business software built around your process" width="100%" />
 
-### Building the infrastructure for modern businesses.
+**Custom ERP and business software built around your process.**
 
-We build connected software that helps businesses manage their people, customers, operations, and sales through one unified ecosystem.
-
-[Website](https://beforth.in) · Nashik, Maharashtra, India
+<a href="https://beforth.in"><img src="https://img.shields.io/badge/beforth.in-1A5BFF?style=flat-square&logo=vercel&logoColor=white" /></a>
+<a href="https://linkedin.com/company/beforth-in"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/beforth.in"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+<a href="mailto:support@beforth.in"><img src="https://img.shields.io/badge/support@beforth.in-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 
 </div>
 
----
+<br/>
 
-## Who We Are
+## What we build
 
-**BeForth is a software company building practical, scalable business solutions for growing organizations.**
+<div align="center">
+<img src="assets/services.svg" alt="BeForth service lines: custom ERP, CRM, HRMS and payroll, inventory, automation, web apps, mobile apps" width="100%" />
+</div>
 
-From enterprise resource planning and human resource management to marketing automation, customer relationship management, and retail systems, we develop software that simplifies complex workflows and brings disconnected business operations together.
+## Platforms
 
-Our goal is simple: **make business software work as one system, not a collection of isolated tools.**
+Custom ERP · HRMS · CRM · POS · Payroll · Salon ERP · Delivery tracking · SEO and SERP tracking · Android and iOS apps · Websites
 
-We combine thoughtful product design, modern engineering, and an understanding of real-world business processes to create solutions that businesses can rely on every day.
+13 of them have working previews on sample data, no signup: **[see them at beforth.in](https://beforth.in)**.
 
-## Our Platforms
+## How we work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Built around your process.** We start from how your team already works, then fit the software to it.
+- **One accountable team.** A small team that owns the outcome, from requirements to QA, DevOps and support.
+- **Connected by design.** People, customers, stock and sales share one system, not a pile of separate tools.
 
-### 👥 HRMS
+## Stack
 
-A centralized platform for managing the employee lifecycle, from onboarding and attendance to leave, payroll, and everyday HR operations.
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,django,python,postgres,flutter,docker,git" />
+</p>
 
-</td>
-<td width="50%" valign="top">
+## Sectors we know well
 
-### 📣 Marketing CRM
-
-A unified workspace for managing leads, tracking customer interactions, organizing campaigns, and streamlining the sales pipeline.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 ERP Dashboard
-
-A centralized view of business activities, operational workflows, and performance metrics, helping teams make informed decisions with greater visibility.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧾 Crumble POS
-
-A point-of-sale solution designed to simplify billing, sales tracking, and day-to-day retail and restaurant operations.
-
-</td>
-</tr>
-</table>
-
-## The BeForth Approach
-
-- **Connected by design** — Our platforms are built around the idea that business functions should work together, enabling better data flow and fewer disconnected workflows.
-- **Built for real operations** — We prioritize practical functionality, reliable workflows, and interfaces designed around how teams actually work.
-- **Designed to grow** — We use modern technologies and containerized infrastructure to support maintainable, scalable software.
-- **Focused on outcomes** — Every solution aims to reduce manual effort, improve visibility, and help businesses operate more efficiently.
-
-## Technology Stack
-
-| Layer | Technologies |
-|---|---|
-| Frontend | React, Next.js, Tailwind CSS |
-| Backend | Django, Node.js |
-| Database | PostgreSQL |
-| Infrastructure | Docker |
-| Version Control | Git, GitHub |
-
-We select technologies based on the needs of each product, with an emphasis on maintainability, performance, and long-term flexibility.
-
-## Our Vision
-
-We envision a world where businesses don't need to piece together dozens of disconnected applications to operate effectively.
-
-BeForth is building toward a connected ecosystem that brings people, customers, processes, and transactions together — giving businesses a stronger foundation to grow, adapt, and move forward.
-
-## Let's Build What's Next
-
-We're building software for businesses that want to work smarter, operate better, and scale with confidence.
+Manufacturing · Logistics and distribution · Pharma · Sales and marketing · HR · Growing businesses
 
 <div align="center">
 
-### BeForth — Business software. Built to work together.
+<br/>
 
-🌐 [beforth.in](https://beforth.in)
+**Think better. Build smarter.**
 
-📍 Nashik, Maharashtra, India
+[Start a project](https://beforth.in) · Nashik, India
 
 </div>

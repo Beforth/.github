@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-label="BeForth: custom ERP and business software built around your process">
+<style>
+:root{--bg:#0D1117;--fg:#F0F6FC;--mut:#8B949E;--grid:#ffffff14}
+@media (prefers-color-scheme:light){:root{--bg:#F6F8FA;--fg:#0D1117;--mut:#57606A;--grid:#0d111712}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.n{font-size:76px;font-weight:800;fill:var(--fg);letter-spacing:-2px}
+.m{font-size:15px;fill:var(--mut)}
+.r{font-size:20px;font-weight:600;fill:url(#g);opacity:0}
+.r1{animation:c 9s infinite}.r2{animation:c 9s 3s infinite}.r3{animation:c 9s 6s infinite}
+@keyframes c{0%{opacity:0;transform:translateY(8px)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-8px)}}
+.sw{animation:s 4.5s ease-in-out infinite}
+@keyframes s{0%{transform:translateX(-130px);opacity:0}15%,85%{opacity:1}100%{transform:translateX(800px);opacity:0}}
+.in{opacity:0;animation:i .9s ease-out forwards}@keyframes i{to{opacity:1}}
+.node{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.in{opacity:1}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1A5BFF"/><stop offset="1" stop-color="#00C896"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#1A5BFF" stop-opacity="0"/><stop offset=".5" stop-color="#1A5BFF"/><stop offset="1" stop-color="#00FFC2" stop-opacity="0"/></linearGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="var(--grid)"/></pattern>
+<clipPath id="k"><rect x="48" y="152" width="784" height="12"/></clipPath>
+</defs>
+<rect width="880" height="280" rx="14" fill="var(--bg)"/><rect width="880" height="280" rx="14" fill="url(#p)"/>
+<rect x=".5" y=".5" width="879" height="279" rx="14" fill="none" stroke="#1A5BFF" stroke-opacity=".5"/>
+<g class="in" style="animation-delay:.1s"><text x="48" y="62" class="m">Nashik, India · est. 2025</text></g>
+<g class="in" style="animation-delay:.35s"><text x="48" y="138" class="n">BEFORTH</text></g>
+<rect x="48" y="157" width="784" height="1" fill="var(--grid)"/>
+<g clip-path="url(#k)"><rect x="48" y="156" width="120" height="3" rx="1.5" fill="url(#l)" class="sw"/></g>
+<text x="48" y="204" class="r r1">Custom ERP &amp; business software</text>
+<text x="48" y="204" class="r r2">Built around your process</text>
+<text x="48" y="204" class="r r3">Think better. Build smarter.</text>
+<g class="in" style="animation-delay:1s"><text x="48" y="246" class="m">ERP · CRM · HRMS · POS · inventory · automation · web &amp; mobile</text></g>
+<g stroke="#1A5BFF" stroke-opacity=".6" fill="none"><path d="M690 70h60l30 30h50M690 100h40l20 20M750 70V40"/></g>
+<g fill="#00C896"><circle cx="690" cy="70" r="4" class="node"/><circle cx="690" cy="100" r="4" class="node" style="animation-delay:.6s"/><circle cx="750" cy="40" r="4" class="node" style="animation-delay:1.2s"/><circle cx="830" cy="100" r="4" class="node" style="animation-delay:1.8s"/></g>
+</svg>
