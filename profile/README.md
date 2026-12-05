@@ -2,9 +2,7 @@
 
 <img src="assets/hero.svg" alt="BeForth: custom ERP and business software built around your process" width="100%" />
 
-**Custom ERP and business software built around your process.**
-
-<a href="https://beforth.in"><img src="https://img.shields.io/badge/beforth.in-1A5BFF?style=flat-square&logo=vercel&logoColor=white" /></a>
+<a href="https://beforth.in"><img src="https://img.shields.io/badge/beforth.in-1C75BC?style=flat-square&logo=vercel&logoColor=white" /></a>
 <a href="https://linkedin.com/company/beforth-in"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/beforth.in"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 <a href="mailto:support@beforth.in"><img src="https://img.shields.io/badge/support@beforth.in-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>

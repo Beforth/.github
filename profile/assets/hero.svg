@@ -1,35 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-label="BeForth: custom ERP and business software built around your process">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="BeForth: custom ERP and business software built around your process">
 <style>
-:root{--bg:#0D1117;--fg:#F0F6FC;--mut:#8B949E;--grid:#ffffff14}
-@media (prefers-color-scheme:light){:root{--bg:#F6F8FA;--fg:#0D1117;--mut:#57606A;--grid:#0d111712}}
-text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.n{font-size:76px;font-weight:800;fill:var(--fg);letter-spacing:-2px}
-.m{font-size:15px;fill:var(--mut)}
-.r{font-size:20px;font-weight:600;fill:url(#g);opacity:0}
-.r1{animation:c 9s infinite}.r2{animation:c 9s 3s infinite}.r3{animation:c 9s 6s infinite}
-@keyframes c{0%{opacity:0;transform:translateY(8px)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-8px)}}
-.sw{animation:s 4.5s ease-in-out infinite}
-@keyframes s{0%{transform:translateX(-130px);opacity:0}15%,85%{opacity:1}100%{transform:translateX(800px);opacity:0}}
-.in{opacity:0;animation:i .9s ease-out forwards}@keyframes i{to{opacity:1}}
-.node{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.in{opacity:1}}
+:root{--bg:#F2F7F9;--ink:#231F20;--mut:#5B6770;--b:#1C75BC;--t:#D6E7F1;--ln:#C9DCE8;--w:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1822;--ink:#EAF2F8;--mut:#93A4B1;--b:#4DA3E8;--t:#1B2D3C;--ln:#2A3F52;--w:#142431}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.e{font-size:12px;font-weight:700;letter-spacing:1.6px;fill:var(--mut)}
+.h{font-size:40px;font-weight:800;letter-spacing:-1.6px;fill:var(--ink)}.hb{fill:var(--b)}
+.p{font-size:15px;fill:var(--mut)}
+.nl{font-size:11px;font-weight:700;fill:var(--ink);text-anchor:middle}
+.sheet{animation:a 10s infinite}.sys{animation:b 10s infinite}
+@keyframes a{0%,40%{opacity:1;transform:none}50%,92%{opacity:0;transform:translateY(-6px)}100%{opacity:1;transform:none}}
+@keyframes b{0%,40%{opacity:0}52%,90%{opacity:1}98%,100%{opacity:0}}
+.ln{stroke:var(--b);stroke-width:1.6;fill:none;stroke-dasharray:70;stroke-dashoffset:70;animation:d 10s infinite}
+@keyframes d{0%,44%{stroke-dashoffset:70}58%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:70}}
+.nd{animation:n 10s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes n{0%,46%{transform:scale(.4);opacity:0}58%{transform:scale(1.08)}64%,90%{transform:scale(1);opacity:1}100%{transform:scale(.4);opacity:0}}
+.in{opacity:0;animation:i .8s ease-out forwards}@keyframes i{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.in,.sys{opacity:1}.ln{stroke-dashoffset:0}.sheet{opacity:0}}
 </style>
-<defs>
-<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1A5BFF"/><stop offset="1" stop-color="#00C896"/></linearGradient>
-<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#1A5BFF" stop-opacity="0"/><stop offset=".5" stop-color="#1A5BFF"/><stop offset="1" stop-color="#00FFC2" stop-opacity="0"/></linearGradient>
-<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="var(--grid)"/></pattern>
-<clipPath id="k"><rect x="48" y="152" width="784" height="12"/></clipPath>
-</defs>
-<rect width="880" height="280" rx="14" fill="var(--bg)"/><rect width="880" height="280" rx="14" fill="url(#p)"/>
-<rect x=".5" y=".5" width="879" height="279" rx="14" fill="none" stroke="#1A5BFF" stroke-opacity=".5"/>
-<g class="in" style="animation-delay:.1s"><text x="48" y="62" class="m">Nashik, India · est. 2025</text></g>
-<g class="in" style="animation-delay:.35s"><text x="48" y="138" class="n">BEFORTH</text></g>
-<rect x="48" y="157" width="784" height="1" fill="var(--grid)"/>
-<g clip-path="url(#k)"><rect x="48" y="156" width="120" height="3" rx="1.5" fill="url(#l)" class="sw"/></g>
-<text x="48" y="204" class="r r1">Custom ERP &amp; business software</text>
-<text x="48" y="204" class="r r2">Built around your process</text>
-<text x="48" y="204" class="r r3">Think better. Build smarter.</text>
-<g class="in" style="animation-delay:1s"><text x="48" y="246" class="m">ERP · CRM · HRMS · POS · inventory · automation · web &amp; mobile</text></g>
-<g stroke="#1A5BFF" stroke-opacity=".6" fill="none"><path d="M690 70h60l30 30h50M690 100h40l20 20M750 70V40"/></g>
-<g fill="#00C896"><circle cx="690" cy="70" r="4" class="node"/><circle cx="690" cy="100" r="4" class="node" style="animation-delay:.6s"/><circle cx="750" cy="40" r="4" class="node" style="animation-delay:1.2s"/><circle cx="830" cy="100" r="4" class="node" style="animation-delay:1.8s"/></g>
+<rect width="880" height="320" rx="16" fill="var(--bg)"/><rect x=".5" y=".5" width="879" height="319" rx="16" fill="none" stroke="var(--ln)"/>
+<g class="in"><text x="48" y="64" class="e">CUSTOM ERP · NASHIK, INDIA</text></g>
+<g class="in" style="animation-delay:.2s"><text x="48" y="126" class="h">Custom ERP and</text><text x="48" y="172" class="h">business software</text><text x="48" y="218" class="h">built around <tspan class="hb">your process.</tspan></text></g>
+<g class="in" style="animation-delay:.5s"><text x="48" y="262" class="p">We replace spreadsheets and scattered tools with one system.</text></g>
+<g transform="translate(610,60)">
+<g class="sheet"><g transform="rotate(-4 90 80)"><rect x="10" y="10" width="170" height="130" rx="6" fill="var(--w)" stroke="var(--ink)" stroke-width="1.6"/><rect x="10" y="10" width="170" height="26" rx="6" fill="var(--t)"/><path d="M10 62H180M10 88H180M10 114H180M66 10V140M123 10V140" stroke="var(--ink)" stroke-opacity=".55" stroke-width="1.2" fill="none"/><path d="M20 24q10-6 20 0M78 24q10-6 20 0M20 76q9-5 18 0M132 100q9-5 18 0M78 126q9-5 18 0" stroke="var(--ink)" fill="none" stroke-width="1.3"/><path d="M76 66l18 18M94 66l-18 18" stroke="var(--ink)" stroke-width="1.6"/></g>
+<g transform="rotate(7 150 160)"><rect x="118" y="116" width="62" height="62" rx="4" fill="var(--t)" stroke="var(--ink)" stroke-width="1.5"/><text x="149" y="158" text-anchor="middle" style="font:700 34px -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" fill="var(--ink)">?</text></g></g>
+<g class="sys">
+<path class="ln" d="M105 85L45 35"/><path class="ln" d="M105 85L175 30"/><path class="ln" d="M105 85L35 135"/><path class="ln" d="M105 85L180 140"/><path class="ln" d="M105 85L105 175" style="animation-delay:.1s"/>
+<g class="nd"><circle cx="105" cy="85" r="26" fill="var(--b)"/><text x="105" y="89" class="nl" style="fill:#fff">ERP</text></g>
+<g class="nd"><circle cx="45" cy="35" r="19" fill="var(--w)" stroke="var(--b)" stroke-width="1.6"/><text x="45" y="39" class="nl">CRM</text></g>
+<g class="nd"><circle cx="175" cy="30" r="19" fill="var(--w)" stroke="var(--b)" stroke-width="1.6"/><text x="175" y="34" class="nl">HR</text></g>
+<g class="nd"><circle cx="35" cy="135" r="19" fill="var(--w)" stroke="var(--b)" stroke-width="1.6"/><text x="35" y="139" class="nl">POS</text></g>
+<g class="nd"><circle cx="180" cy="140" r="19" fill="var(--w)" stroke="var(--b)" stroke-width="1.6"/><text x="180" y="144" class="nl">INV</text></g>
+<g class="nd"><circle cx="105" cy="175" r="19" fill="var(--w)" stroke="var(--b)" stroke-width="1.6"/><text x="105" y="179" class="nl">PAY</text></g>
+</g></g>
 </svg>
